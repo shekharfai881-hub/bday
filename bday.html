@@ -820,31 +820,31 @@ if (!('ontouchstart' in window)) {
   });
 }
 
-/* =========================================================================
-   9. MUSIC TOGGLE
-   ========================================================================= */
-const music = document.getElementById('bg-music');
-const musicBtn = document.getElementById('music-toggle');
-const iconPlay = document.getElementById('music-icon-play');
-const iconPause = document.getElementById('music-icon-pause');
-const eq = document.getElementById('music-eq');
-let playing = false;
-musicBtn.addEventListener('click', () => {
-  playing = !playing;
-  if (playing) {
-    music.play().catch(() => { /* no source loaded yet — add one in the <audio> tag */ });
-    iconPlay.classList.add('hidden');
-    iconPause.classList.remove('hidden');
-    eq.classList.remove('hidden');
-    musicBtn.setAttribute('aria-label', 'Pause background music');
-  } else {
-    music.pause();
-    iconPlay.classList.remove('hidden');
-    iconPause.classList.add('hidden');
-    eq.classList.add('hidden');
-    musicBtn.setAttribute('aria-label', 'Play background music');
-  }
-});
+// /* =========================================================================
+//    9. MUSIC TOGGLE
+//    ========================================================================= */
+// const music = document.getElementById('bg-music');
+// const musicBtn = document.getElementById('music-toggle');
+// const iconPlay = document.getElementById('music-icon-play');
+// const iconPause = document.getElementById('music-icon-pause');
+// const eq = document.getElementById('music-eq');
+// let playing = false;
+// musicBtn.addEventListener('click', () => {
+//   playing = !playing;
+//   if (playing) {
+//     music.play().catch(() => { /* no source loaded yet — add one in the <audio> tag */ });
+//     iconPlay.classList.add('hidden');
+//     iconPause.classList.remove('hidden');
+//     eq.classList.remove('hidden');
+//     musicBtn.setAttribute('aria-label', 'Pause background music');
+//   } else {
+//     music.pause();
+//     iconPlay.classList.remove('hidden');
+//     iconPause.classList.add('hidden');
+//     eq.classList.add('hidden');
+//     musicBtn.setAttribute('aria-label', 'Play background music');
+//   }
+// });
 </script>
 </body>
 </html>
